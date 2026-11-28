@@ -1,7 +1,7 @@
 # air-aware
 HINT 320 Global Health Group Presentation Visual Demo
 
-Air Aware helps people in the greater Kelowna area find clean indoor air spaces and free masks during wildfire smoke season. It also shows the live Air Quality Health Index (AQHI).
+Air Aware helps people find clean indoor air spaces and free masks during wildfire smoke season. It also shows the live Air Quality Health Index (AQHI) for Canadian regions.
 
 **Live site:** https://patrikbalazsy.github.io/air-aware/ (`qr-code.png` links here)
 
