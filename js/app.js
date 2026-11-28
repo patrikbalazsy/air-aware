@@ -174,7 +174,11 @@
       .then(function () { clearTimeout(timer); render(); });
   }
 
-  el.demo.addEventListener("click", function () { state.demo = !state.demo; render(); });
+  el.demo.addEventListener("click", function () {
+    state.demo = !state.demo;
+    document.body.classList.toggle("smoke", state.demo);
+    render();
+  });
   var collapse = document.querySelector(".aq-collapse");
   collapse.addEventListener("click", function () {
     var c = el.panel.classList.toggle("collapsed");
