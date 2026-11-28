@@ -11,11 +11,8 @@ Air Aware helps people in the greater Kelowna area find clean indoor air spaces 
 
 ## How it works
 - Plain HTML, CSS and JS. No build step and no API keys.
-- The map uses [Leaflet](https://leafletjs.com) with CARTO Voyager tiles (OpenStreetMap data).
+- The map uses [Leaflet](https://leafletjs.com) with standard OpenStreetMap tiles (no key needed).
 - Air quality comes from Environment and Climate Change Canada's open API: [AQHI observations](https://api.weather.gc.ca/collections/aqhi-observations-realtime), Central Okanagan station `JAFUV`. If the API is down, the overlay shows the last cached reading.
 - **Preview a smoke day** shows a simulated AQHI of 8, for demos outside fire season.
 - English and French are toggled with the FR/EN button, and `?lang=fr` also works. Both languages live in the HTML as `lang="en"` / `lang="fr"` blocks.
 - Locations are in `data/locations.js`, with coordinates looked up ahead of time. To add a site, copy an entry and set `lat` and `lng`.
-
-## Deploy
-Push to `main`, then go to **Settings → Pages → Deploy from a branch → `main` / root**.

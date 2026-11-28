@@ -82,6 +82,8 @@ html[lang="fr"] [lang="en"]:not(html) { display: none !important; }
 /* ---------- Map page ---------- */
 .map-page { height: 100%; display: flex; flex-direction: column; }
 #map { flex: 1; min-height: 0; background: #dfe7f1; }
+/* soften OSM's bright colours to sit with the blue theme */
+.leaflet-tile-pane { filter: saturate(0.7) brightness(1.03); }
 
 .panel {
   position: absolute; z-index: 900;
