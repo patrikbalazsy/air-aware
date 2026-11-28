@@ -17,4 +17,5 @@ Air Aware helps people in the greater Kelowna area find clean indoor air spaces 
 - English and French are toggled with the FR/EN button, and `?lang=fr` also works. Both languages live in the HTML as `lang="en"` / `lang="fr"` blocks.
 - Locations are in `data/locations.js`, with coordinates looked up ahead of time. To add a site, copy an entry and set `lat` and `lng`.
 
+## Status
 [![pages-build-deployment](https://github.com/patrikbalazsy/air-aware/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/patrikbalazsy/air-aware/actions/workflows/pages/pages-build-deployment)
